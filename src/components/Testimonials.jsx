@@ -9,39 +9,53 @@ const Testimonials = () => {
     const testimonials = [
         {
             name: "Alessandro Fontana",
-            role: "Titolare, Officina Meccanica Fontana",
-            text: "L'IA di Autobiz gestisce tutti i nostri appuntamenti via chat. Non perdiamo più una richiesta mentre siamo occupati in officina, un cambio di passo incredibile.",
-            avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&h=150&auto=format&fit=crop"
-        },
-        {
-            name: "Dott. Roberto Moretti",
-            role: "Direttore, Studio Medico Moretti",
-            text: "La Segretaria AI risponde 24/7 alle domande dei pazienti per prenotazioni e info di base. Professionalità e competenza tecnica di altissimo livello.",
-            avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&h=150&auto=format&fit=crop"
-        },
-        {
-            name: "Elena Gatti",
-            role: "Proprietaria, Boutique Gatti",
-            text: "Automatizzare le risposte alle domande frequenti sui social ci ha permesso di concentrarci solo sulla vendita. Un supporto indispensabile per una piccola attività.",
-            avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&h=150&auto=format&fit=crop"
+            role: "Titolare Officina",
+            text: "La Segretaria AI gestisce tutti i nostri appuntamenti via chat anche quando siamo sotto un'auto. Non perdiamo più una richiesta, un cambio di passo incredibile."
         },
         {
             name: "Marco Pozzi",
-            role: "CEO, Pozzi Forniture Edili",
-            text: "Grazie all'automazione dei processi d'ordine, abbiamo ridotto gli errori del 40%. La tecnologia di Autobiz è diventata il cuore della nostra logistica.",
-            avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&h=150&auto=format&fit=crop"
+            role: "CEO Logistica Srl",
+            text: "Grazie all'Automazione dei Processi abbiamo eliminato le attività ripetitive che bloccavano il team. Ora siamo molto più veloci e precisi negli ordini."
         },
         {
-            name: "Sofia Riva",
-            role: "Marketing Manager, Ristorante Da Dante",
-            text: "Il sistema di prenotazione AI è incredibile. Riconosce i clienti abituali e gestisce i tavoli senza che io debba mai alzare il telefono durante il servizio.",
-            avatar: "https://images.unsplash.com/photo-1548142813-c348350df52b?q=80&w=150&h=150&auto=format&fit=crop"
+            name: "Dott. Roberto Moretti",
+            role: "Direttore Studio Medico",
+            text: "La nostra Segretaria AI è sempre disponibile, 24/7. Risponde ai pazienti e fissa le visite in totale autonomia, garantendo una professionalità impeccabile."
+        },
+        {
+            name: "Elena Gatti",
+            role: "Proprietaria Boutique",
+            text: "Cercavamo una soluzione per un problema specifico di gestione scorte e Autobiz ha creato una soluzione personalizzata che ha risolto ogni grattacapo."
         },
         {
             name: "Fabio Serra",
-            role: "Fondatore, Serra Consulting",
-            text: "Cercavo un modo per scalare la mia consulenza e Autobiz ha creato un assistente AI che risponde esattamente come farei io. Tecnologia sorprendente.",
-            avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=150&h=150&auto=format&fit=crop"
+            role: "Fondatore Consulenza",
+            text: "L'automazione dei processi aziendali ci ha permesso di scalare senza aumentare il personale. L'IA gestisce i flussi di lavoro in modo perfetto."
+        },
+        {
+            name: "Sofia Riva",
+            role: "Manager Ristorante",
+            text: "Non dobbiamo più alzare il telefono durante il servizio. La Segretaria AI prende le prenotazioni e risponde alle domande dei clienti istantaneamente."
+        },
+        {
+            name: "Giulia Bianchi",
+            role: "Responsabile Operations",
+            text: "La soluzione personalizzata creata per il nostro workflow è stata la chiave della nostra crescita. Un'AI cucita su misura per le nostre reali necessità."
+        },
+        {
+            name: "Luca Verdi",
+            role: "Imprenditore Tech",
+            text: "Automatizzare le attività ripetitive con l'AI ha liberato il nostro team creativo. Autobiz ha capito subito come ottimizzare ogni singolo processo."
+        },
+        {
+            name: "Marta Neri",
+            role: "Direttrice Hotel",
+            text: "La Segretaria AI è il cuore del nostro customer care. Gestisce richieste e prenotazioni in 5 lingue diverse, sempre gentile e impeccabile."
+        },
+        {
+            name: "Giorgio Russo",
+            role: "Studio Professionale",
+            text: "Abbiamo risolto un problema di smistamento lead con una soluzione personalizzata di Autobiz. Tecnologia all'avanguardia per un business moderno."
         }
     ];
 
@@ -102,7 +116,7 @@ const Testimonials = () => {
                     maxWidth: '850px',
                     margin: '0 auto',
                     position: 'relative',
-                    minHeight: '400px', // Reduced from 520px
+                    minHeight: '350px',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center'
@@ -116,12 +130,12 @@ const Testimonials = () => {
                             animate="center"
                             exit="exit"
                             transition={{
-                                x: { type: "spring", stiffness: 500, damping: 40 }, // Increased stiffness for speed
-                                opacity: { duration: 0.2 } // Faster fade
+                                x: { type: "spring", stiffness: 500, damping: 40 },
+                                opacity: { duration: 0.2 }
                             }}
                             style={{
                                 width: '100%',
-                                padding: 'clamp(25px, 8vw, 60px)',
+                                padding: 'clamp(30px, 8vw, 60px)',
                                 borderRadius: '35px',
                                 backgroundColor: 'white',
                                 boxShadow: '0 30px 60px rgba(0, 82, 204, 0.08)',
@@ -154,28 +168,14 @@ const Testimonials = () => {
                             <div style={{
                                 display: 'flex',
                                 flexDirection: 'column',
-                                alignItems: 'center',
-                                gap: '15px'
+                                alignItems: 'center'
                             }}>
-                                <img
-                                    src={testimonials[currentIndex].avatar}
-                                    alt={testimonials[currentIndex].name}
-                                    style={{
-                                        width: '80px',
-                                        height: '80px',
-                                        borderRadius: '25px',
-                                        objectFit: 'cover',
-                                        boxShadow: '0 10px 20px rgba(0,0,0,0.1)'
-                                    }}
-                                />
-                                <div>
-                                    <h4 style={{ fontSize: '1.2rem', color: 'var(--dark)', fontWeight: 700, margin: '0 0 5px 0' }}>
-                                        {testimonials[currentIndex].name}
-                                    </h4>
-                                    <p style={{ fontSize: '1rem', color: 'var(--primary)', fontWeight: 500, margin: 0 }}>
-                                        {testimonials[currentIndex].role}
-                                    </p>
-                                </div>
+                                <h4 style={{ fontSize: '1.2rem', color: 'var(--dark)', fontWeight: 700, margin: '0 0 5px 0' }}>
+                                    {testimonials[currentIndex].name}
+                                </h4>
+                                <p style={{ fontSize: '1rem', color: 'var(--primary)', fontWeight: 500, margin: 0 }}>
+                                    {testimonials[currentIndex].role}
+                                </p>
                             </div>
                         </motion.div>
                     </AnimatePresence>
@@ -185,7 +185,7 @@ const Testimonials = () => {
                         className="testimonial-nav-container"
                         style={{
                             position: 'absolute',
-                            width: 'calc(100% + 120px)', // Pushing arrows further out
+                            width: 'calc(100% + 120px)',
                             display: 'flex',
                             justifyContent: 'space-between',
                             left: '-60px',
@@ -243,7 +243,8 @@ const Testimonials = () => {
                     display: 'flex',
                     justifyContent: 'center',
                     gap: '12px',
-                    marginTop: '40px'
+                    marginTop: '40px',
+                    flexWrap: 'wrap'
                 }}>
                     {testimonials.map((_, i) => (
                         <button
@@ -253,9 +254,9 @@ const Testimonials = () => {
                                 setCurrentIndex(i);
                             }}
                             style={{
-                                width: currentIndex === i ? '40px' : '12px',
-                                height: '6px',
-                                borderRadius: '3px',
+                                width: currentIndex === i ? '24px' : '8px',
+                                height: '8px',
+                                borderRadius: '4px',
                                 border: 'none',
                                 backgroundColor: currentIndex === i ? 'var(--primary)' : 'rgba(0, 82, 204, 0.15)',
                                 cursor: 'pointer',
@@ -284,23 +285,12 @@ const Testimonials = () => {
                     }
                 }
 
-                @media (max-width: 1024px) {
-                    .carousel-nav-btn {
-                        width: 50px !important;
-                        height: 50px !important;
-                    }
-                    .testimonial-nav-container {
-                        width: calc(100% + 40px) !important;
-                        left: -20px !important;
-                    }
-                }
-
                 @media (max-width: 768px) {
                     .section#testimonianze {
                         padding: 60px 0 !important;
                     }
                     .testimonial-wrapper {
-                        min-height: 380px !important;
+                        min-height: 400px !important;
                     }
                     .carousel-nav-btn {
                         width: 45px !important;
@@ -309,13 +299,13 @@ const Testimonials = () => {
                     .testimonial-nav-container {
                         width: calc(100% + 30px) !important;
                         left: -15px !important;
-                        display: flex !important;
-                        position: absolute !important;
-                        margin-top: 0 !important;
                     }
                 }
 
                 @media (max-width: 480px) {
+                    .testimonial-wrapper {
+                        min-height: 450px !important;
+                    }
                     .testimonial-nav-container {
                         width: calc(100% + 20px) !important;
                         left: -10px !important;
@@ -324,7 +314,8 @@ const Testimonials = () => {
                         width: 40px !important;
                         height: 40px !important;
                     }
-                }            `}</style>
+                }
+            `}</style>
         </section>
     );
 };
